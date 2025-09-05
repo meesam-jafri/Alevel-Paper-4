@@ -1,0 +1,7 @@
+did this paper before so knew most of the solutions
+
+. use previous pointer for address of previous value in addingnode()
+. practice OOPs,just do what the question say
+.print full location of file to open with "\\" in place of "\"
+
+MARKS : (65/75)
